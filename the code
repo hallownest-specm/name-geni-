@@ -1,0 +1,4 @@
+print("welcom to our app (name geni) ")
+name=input("what is your nickname? \n ")
+Channel_content=input("what is your Channel about ? \n")
+print(('you could name your channel ')+ ('(')   + (Channel_content ) + (" with ") + (name) + (')'))
